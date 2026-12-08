@@ -1,6 +1,10 @@
 <resources>
     <string name="app_name">AssignmentTwo</string>
 
+    <!-- Main screen -->
+    <string name="play_game">Play Game</string>
+    <string name="cd_banner">Whack-a-Mole banner with a mole holding a mallet</string>
+
     <!-- Description of the WHACK-A-MOLE title image shown at the top of several screens -->
     <string name="cd_title_image">Whack-a-Mole</string>
 
