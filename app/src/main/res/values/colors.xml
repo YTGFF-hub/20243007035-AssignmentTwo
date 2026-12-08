@@ -2,4 +2,6 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <!-- Purple text colour given in Appendix E of the specification -->
+    <color name="purple">#FF6750A4</color>
 </resources>

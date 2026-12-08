@@ -1,6 +1,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.AssignmentTwo" parent="Theme.Material3.DayNight.NoActionBar">
+    <!--
+        Base application theme in dark mode.
+        Kept the same as the light theme, because every screen has a fixed
+        white background and dark text would otherwise turn white.
+    -->
+    <style name="Base.Theme.AssignmentTwo" parent="Theme.Material3.Light.NoActionBar">
         <!-- Customize your dark theme here. -->
         <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
     </style>
