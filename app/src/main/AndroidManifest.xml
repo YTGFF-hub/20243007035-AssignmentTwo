@@ -11,6 +11,14 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.AssignmentTwo">
+        <!--
+            noHistory: the game is removed from the back stack when the player leaves it,
+            so Back on the PlayerActivity returns to the MainActivity (Appendix C and E).
+        -->
+        <activity
+            android:name=".GameActivity"
+            android:exported="false"
+            android:noHistory="true" />
         <activity
             android:name=".MainActivity"
             android:exported="true"
