@@ -11,4 +11,18 @@
     <string name="timer_text">Time: %1$d</string>
     <string name="score_text">Score: %1$d</string>
     <string name="cd_mole_hole">Mole hole</string>
+
+    <!-- Player screen -->
+    <string name="hint_player_name">Enter name</string>
+    <string name="avatar_colour">Avatar Colour</string>
+    <string name="avatar_grey">Grey</string>
+    <string name="avatar_blue">Blue</string>
+    <string name="avatar_orange">Orange</string>
+    <string name="avatar_green">Green</string>
+    <string name="avatar_purple">Purple</string>
+    <string name="avatar_pink">Pink</string>
+    <string name="submit">Submit</string>
+    <!-- Shown when Submit is clicked without a name or without an avatar colour -->
+    <string name="error_empty_name">Please enter your name</string>
+    <string name="error_no_avatar">Please choose an avatar colour</string>
 </resources>
