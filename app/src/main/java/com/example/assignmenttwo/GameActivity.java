@@ -55,9 +55,16 @@ public class GameActivity extends AppCompatActivity {
     @Override
     protected void onPause() {
         super.onPause();
-        // Leaving the game screen (Back, Home or Recents) ends the game, so stop the timer and
-        // the mole loop here. onDestroy() would be too late: it can run about a second after
-        // the MainActivity is shown again, and the timer could still open the PlayerActivity.
+        // Leaving the game screen (Back, Home, Recents or turning the screen off) ends the game,
+        // so stop the timer and the mole loop here. onDestroy() would be too late: it can run
+        // about a second after the MainActivity is shown again, and the timer could still open
+        // the PlayerActivity.
         gameLogic.stopGame();
+        // The stopped game cannot go on, so close this screen as well. noHistory does not close
+        // it when the screen is turned off, and it would come back frozen after unlocking.
+        // When the screen is rotated, Android recreates the activity and a new game starts.
+        if (!isChangingConfigurations()) {
+            finish();
+        }
     }
 }
