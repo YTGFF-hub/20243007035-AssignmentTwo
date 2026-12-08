@@ -25,4 +25,10 @@
     <!-- Shown when Submit is clicked without a name or without an avatar colour -->
     <string name="error_empty_name">Please enter your name</string>
     <string name="error_no_avatar">Please choose an avatar colour</string>
+
+    <!-- Leaderboard screen (the heading text is also the label of the Leaderboard button) -->
+    <string name="leaderboard">Leaderboard</string>
+    <!-- Name column of a leaderboard row, as in the screenshot (e.g. "Judy scored:") -->
+    <string name="leaderboard_name">%1$s scored:</string>
+    <string name="cd_player_avatar">Player avatar</string>
 </resources>
